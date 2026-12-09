@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3a78"/><stop offset=".55" stop-color="#0d1b3d"/><stop offset="1" stop-color="#070d1f"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#5b9bff" stop-opacity=".5"/><stop offset="1" stop-color="#5b9bff" stop-opacity="0"/></radialGradient>
+<linearGradient id="ring" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#5aa8ff"/><stop offset=".6" stop-color="#9b8cff"/><stop offset="1" stop-color="#f6cf7a"/></linearGradient>
+<linearGradient id="la" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#22b88c"/><stop offset="1" stop-color="#86efc6"/></linearGradient>
+<linearGradient id="lb" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#eaa63a"/><stop offset="1" stop-color="#ffe3a0"/></linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<rect width="512" height="512" fill="url(#glow)"/>
+<circle cx="256" cy="256" r="138" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".11" stroke-width="22"/>
+<circle cx="256" cy="256" r="138" fill="none" stroke="url(#ring)" stroke-width="22" stroke-linecap="round" stroke-dasharray="650 868" transform="rotate(-100 256 256)"/>
+<path d="M256 338V258" stroke="#86efc6" stroke-width="14" stroke-linecap="round" fill="none"/>
+<path d="M256 264c-2-42-31-64-74-64 0 43 29 66 74 64z" fill="url(#la)"/>
+<path d="M256 246c2-35 25-56 64-56 0 37-25 58-64 56z" fill="url(#lb)"/>
+<ellipse cx="256" cy="342" rx="36" ry="8" fill="#000" fill-opacity=".28"/>
+<circle cx="372" cy="138" r="5" fill="#fff" fill-opacity=".85"/><circle cx="146" cy="176" r="3.5" fill="#fff" fill-opacity=".55"/><circle cx="392" cy="372" r="3" fill="#fff" fill-opacity=".4"/>
+</svg>
